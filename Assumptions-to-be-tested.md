@@ -3,3 +3,5 @@
 - [ ] Consecutive pointer move events can fire with the same coordinates
 - [ ] Pointer move event coordinates are always found in coalesced events
 - [ ] Pointer events, touch events, and touch events always have the same coordinates
+- [ ] Pointer events are only coalesced when using a mouse (i.e. not touch or trackpad)
+- [ ] Pointer events are only coalesced in Chrome
