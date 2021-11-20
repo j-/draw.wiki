@@ -1,0 +1,5 @@
+- [ ] Pointer down and first pointer move events always have the same coordinates
+- [ ] Pointer up and last pointer move events always have the same coordinates
+- [ ] Consecutive pointer move events can fire with the same coordinates
+- [ ] Pointer move event coordinates are always found in coalesced events
+- [ ] Pointer events, touch events, and touch events always have the same coordinates
